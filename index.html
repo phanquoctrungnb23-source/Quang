@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Đầu Bếp Trẻ - Nơi Hương Vị Bắt Đầu</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #222; background-color: #fffaf0; }
+    header { background: linear-gradient(135deg, #8b0000, #c8102e, #ff4500); color: white; text-align: center; padding: 20px 0; }
+    .banner { width: 100%; height: 420px; background: url('https://media.istockphoto.com/id/824283900/photo/professional-chef-cooks-flambe-style-he-prepares-dish-in-a-pan-with-open-flames-he-works-in-a.jpg?s=1024x1024&w=is&k=20&c=YL86dc_lCk5w_FjLM0piU0LcJ33b2ex3DrglJBgwM20=') center/cover no-repeat; position: relative; }
+    .slogan { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: rgba(0, 0, 0, 0.65); padding: 35px 70px; border-radius: 25px; backdrop-filter: blur(10px); text-align: center; }
+    .slogan h1 { font-size: 3.8rem; margin-bottom: 15px; text-shadow: 0 5px 15px rgba(0,0,0,0.9); }
+    .slogan p { font-size: 1.6rem; opacity: 0.95; }
+    main { max-width: 1200px; margin: 50px auto; padding: 0 20px; }
+    .content-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 35px; }
+    .card { background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 25px rgba(139,0,0,0.1); transition: transform 0.3s, box-shadow 0.3s; }
+    .card:hover { transform: translateY(-10px); box-shadow: 0 15px 40px rgba(139,0,0,0.15); }
+    .card img { width: 100%; height: 220px; object-fit: cover; }
+    .card-content { padding: 25px; }
+    .card h3 { margin-bottom: 15px; color: #c8102e; font-size: 1.6rem; }
+    footer { background: #8b0000; color: white; text-align: center; padding: 40px 20px; margin-top: 70px; }
+    footer p { margin: 10px 0; font-size: 1.1rem; }
+  </style>
+</head>
+<body>
+
+  <!-- Đầu trang (Header) -->
+  <header>
+    <div class="banner">
+      <div class="slogan">
+        <h1>Lửa Trong Bếp – Hương Vị Cuộc Sống</h1>
+        <p>Đầu bếp không chỉ nấu ăn, mà còn kể chuyện qua từng món ngon!</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Phần nội dung chính -->
+  <main>
+    <div class="content-grid">
+      <div class="card">
+        <img src="https://media.istockphoto.com/id/824283900/photo/professional-chef-cooks-flambe-style-he-prepares-dish-in-a-pan-with-open-flames-he-works-in-a.jpg?s=1024x1024&w=is&k=20&c=YL86dc_lCk5w_FjLM0piU0LcJ33b2ex3DrglJBgwM20=" alt="Đầu bếp flambe lửa bùng">
+        <div class="card-content">
+          <h3>Kỹ năng cơ bản cho đầu bếp trẻ</h3>
+          <p>Cắt thái, nêm nếm, kiểm soát lửa – từ zero đến pro chỉ trong vài tháng luyện tập.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://rosebudsteak.com/wp-content/uploads/2024/08/RB-Steak-Kitchen-83-1.jpg" alt="Món bò bít tết đẹp mắt">
+        <div class="card-content">
+          <h3>Món ngon dễ làm tại nhà</h3>
+          <p>Steak hoàn hảo, pasta homemade, salad tươi – công thức chi tiết kèm mẹo trình bày đẹp như nhà hàng.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.ajc.com/resizer/v2/IBGZPC3JMTIZ2KIVWR34HJVGUI.JPG?auth=2ff52f543849242971d0a48b6a0f45e1b82835460f6343898bdd8b0c3e64608f&width=3840&height=2560&smart=true" alt="Nhóm đầu bếp trẻ học tập">
+        <div class="card-content">
+          <h3>Cộng đồng & Lớp học</h3>
+          <p>Kết nối với các bạn đam mê bếp, chia sẻ công thức, tham gia workshop, challenge nấu ăn hàng tháng.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://bonnieplants.com/cdn/shop/articles/Colorful-harvest-shot_horizontal_v2_7e380ecf-365f-4188-86f8-79410379e1ce.jpg?v=1642541621" alt="Nguyên liệu tươi đa sắc màu">
+        <div class="card-content">
+          <h3>Nguyên liệu tươi & Bí quyết</h3>
+          <p>Chọn rau củ quả tươi, gia vị Việt – Tây, cách bảo quản để món ăn luôn đỉnh cao hương vị.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Cuối trang (Footer) -->
+  <footer>
+    <p>© 2026 DauBepTre.vn – Nền tảng dành cho đầu bếp trẻ và người yêu ẩm thực Việt Nam</p>
+    <p>Hotline: 0909 123 456 | Email: contact@daubeptre.vn</p>
+    <p>Cook with Passion – Eat with Love 🍳🔥</p>
+  </footer>
+
+</body>
+</html>
